@@ -1,0 +1,1 @@
+trollmod wiki. all rights reserved.
